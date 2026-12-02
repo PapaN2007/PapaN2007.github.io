@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:35:34+00:00",
+  "generated_at": "2026-12-02T03:39:51+00:00",
   "github_username": "PapaN2007",
   "github_synced": true,
   "obsidian_synced": true,
@@ -238,7 +238,7 @@
     },
     {
       "id": "gh-papanblackjack",
-      "title": "Black Jack",
+      "title": "Blackjack",
       "repo": "PapaNBlackJack",
       "summary": "A JavaScript project.",
       "notes": "",
@@ -344,34 +344,6 @@
       "created": "2024-10-09T15:19:49Z",
       "updated": "2024-10-09T15:20:39Z",
       "pushed_at": "2024-10-09T15:20:39Z",
-      "featured": false
-    },
-    {
-      "id": "gh-bj",
-      "title": "Blackjack (BJ)",
-      "repo": "BJ",
-      "summary": "A JavaScript project.",
-      "notes": "",
-      "languages": {
-        "JavaScript": 586,
-        "HTML": 371,
-        "CSS": 62
-      },
-      "primary_language": "JavaScript",
-      "stack": [],
-      "topics": [],
-      "status": "Completed",
-      "sources": [
-        "GitHub"
-      ],
-      "repo_url": "https://github.com/PapaN2007/BJ",
-      "demo_url": "",
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "created": "2024-09-20T18:29:50Z",
-      "updated": "2024-09-20T18:41:47Z",
-      "pushed_at": "2024-09-20T18:41:47Z",
       "featured": false
     },
     {
@@ -606,32 +578,6 @@
       "created": "2023-09-22T13:14:07Z",
       "updated": "2023-09-22T13:14:13Z",
       "pushed_at": "2023-09-22T13:14:13Z",
-      "featured": false
-    },
-    {
-      "id": "gh-ndiayetipcalculator",
-      "title": "Tip Calculator",
-      "repo": "NdiayeTipCalculator",
-      "summary": "A Java project.",
-      "notes": "",
-      "languages": {
-        "Java": 2540
-      },
-      "primary_language": "Java",
-      "stack": [],
-      "topics": [],
-      "status": "Completed",
-      "sources": [
-        "GitHub"
-      ],
-      "repo_url": "https://github.com/PapaN2007/NdiayeTipCalculator",
-      "demo_url": "",
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "created": "2023-09-21T13:08:57Z",
-      "updated": "2023-09-21T13:23:47Z",
-      "pushed_at": "2023-09-21T13:23:47Z",
       "featured": false
     }
   ]
