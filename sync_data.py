@@ -348,6 +348,33 @@ def merge(github, obsidian):
     return merged
 
 
+def detect_changes(previous, projects):
+    """GitHub repos that are new since the last sync, or have new pushes."""
+    before = {p["repo"]: p for p in previous if p.get("repo")}
+    changes = []
+    for p in projects:
+        if not p.get("repo"):
+            continue
+        old = before.get(p["repo"])
+        if old is None:
+            kind = "new"
+        elif old.get("pushed_at") != p.get("pushed_at"):
+            kind = "updated"
+        else:
+            continue
+        changes.append({k: p.get(k) for k in ("title", "repo", "repo_url", "summary", "primary_language", "status", "updated", "stars")} | {"kind": kind})
+    return changes
+
+
+def write_changes(changes):
+    """CI sets SYNC_CHANGES_FILE so the workflow can post Discord notifications."""
+    path = os.environ.get("SYNC_CHANGES_FILE")
+    if path:
+        Path(path).write_text(json.dumps(changes, indent=2, ensure_ascii=False), encoding="utf-8")
+    if changes:
+        print(f"[info] {len(changes)} new/updated repo(s): " + ", ".join(c["repo"] for c in changes))
+
+
 def main():
     cfg = load_config()
     previous = load_json(OUT_FILE, {}).get("projects", [])
@@ -359,6 +386,8 @@ def main():
     if not projects and previous:
         print("[warn] Nothing synced; leaving the existing data/projects.json untouched.")
         return 1
+
+    write_changes(detect_changes(previous, projects) if previous else [])
 
     if projects == previous:
         print(f"[done] No changes: data/projects.json already up to date ({len(projects)} projects).")

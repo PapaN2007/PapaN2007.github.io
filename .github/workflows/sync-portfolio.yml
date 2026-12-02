@@ -36,6 +36,7 @@ jobs:
       - name: Sync GitHub repos into data/projects.json
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SYNC_CHANGES_FILE: ${{ runner.temp }}/changes.json   # list of new/updated repos
         run: python sync_data.py
 
       - name: Commit and push if data changed
@@ -53,6 +54,12 @@ jobs:
           git pull --rebase origin main
           git push origin HEAD:main
           echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Notify Discord about new/updated repos
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}   # skipped quietly if the secret isn't set
+        run: python notify_discord.py "${{ runner.temp }}/changes.json"
 
   deploy:
     needs: sync

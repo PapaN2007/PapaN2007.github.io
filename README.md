@@ -127,3 +127,16 @@ Delete any default "parking" A or CNAME records the registrar created for `@` or
 Optional but recommended: verify the domain under your GitHub account **Settings → Pages → Add a domain**, so nobody else can claim it on GitHub.
 
 Remember the free domain lasts one year. Set a reminder to renew it or move to a paid one.
+
+## 3. Discord server
+
+`setup_discord.py` builds the Discord server layout (info, projects and second-brain channels), posts project embeds in `#github-repos` and `#obsidian-notes`, and creates a **Portfolio Sync** webhook. It's safe to re-run: it reuses existing channels and replaces its own old embeds.
+
+```powershell
+pip install "discord.py>=2.4" python-dotenv
+python setup_discord.py
+```
+
+It reads `DISCORD_BOT_TOKEN` from `.env` and writes `DISCORD_WEBHOOK_URL` back to `.env`. **`.env` is gitignored. Never commit it.** (In Notepad, save it as type *All Files* so it isn't named `.env.txt`.)
+
+To get repo notifications in Discord, add the webhook URL as a repo secret named `DISCORD_WEBHOOK_URL` (**Settings → Secrets and variables → Actions**). After that, every workflow run that finds a new or updated repo posts an embed to `#github-repos`. Without the secret, the step is skipped.

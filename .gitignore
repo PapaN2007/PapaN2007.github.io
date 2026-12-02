@@ -1,6 +1,10 @@
 # Private: your local vault path. Never push this.
 sync_config.local.json
 .env
+.env.*
+*.env
+*.env.txt
+.discord_webhook*
 *.local.json
 !sync_config.local.example.json
 
