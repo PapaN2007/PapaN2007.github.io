@@ -140,3 +140,15 @@ python setup_discord.py
 It reads `DISCORD_BOT_TOKEN` from `.env` and writes `DISCORD_WEBHOOK_URL` back to `.env`. **`.env` is gitignored. Never commit it.** (In Notepad, save it as type *All Files* so it isn't named `.env.txt`.)
 
 To get repo notifications in Discord, add the webhook URL as a repo secret named `DISCORD_WEBHOOK_URL` (**Settings → Secrets and variables → Actions**). After that, every workflow run that finds a new or updated repo posts an embed to `#github-repos`. Without the secret, the step is skipped.
+
+## 4. Hands-free Obsidian sync (Windows)
+
+`auto_sync.ps1` pulls, runs `sync_data.py`, and commits and pushes `data/projects.json` only if something changed. It also posts any newly added Obsidian project notes to Discord (using `DISCORD_WEBHOOK_URL` from `.env`). It runs silently every hour and at logon as the Task Scheduler task **ObsidianPortfolioSync**. Log: `logs\auto_sync.log`.
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\auto_sync.ps1             # run once now
+powershell -ExecutionPolicy Bypass -File .\auto_sync.ps1 -Register   # (re)create the hourly task
+Unregister-ScheduledTask -TaskName ObsidianPortfolioSync              # remove it
+```
+
+So the flow is: tag a note `portfolio` in Obsidian, and within an hour it's on the site and in Discord.
