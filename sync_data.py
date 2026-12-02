@@ -236,15 +236,43 @@ def as_list(v):
     return v if isinstance(v, list) else [v]
 
 
+OVERLAY_KEYS = ("title", "summary", "notes", "stack", "topics", "status", "demo_url", "featured")
+
+
+def previous_notes(previous):
+    """Rebuild the Obsidian notes from the last sync, so CI (which has no vault) keeps them."""
+    notes = []
+    for p in previous:
+        if p.get("sources") == ["Obsidian"]:
+            notes.append(dict(p, github=""))
+        elif p.get("obsidian"):
+            o = p["obsidian"]
+            note = {k: o.get(k) for k in OVERLAY_KEYS}
+            note.update({
+                "id": "ob-" + re.sub(r"[^a-z0-9]+", "-", str(o.get("title", "")).lower()).strip("-"),
+                "repo": None, "github": p.get("repo") or "", "languages": {}, "primary_language": None,
+                "sources": ["Obsidian"], "repo_url": "", "stars": 0, "forks": 0, "fork": False,
+                "created": p.get("created"), "updated": p.get("updated"),
+            })
+            notes.append(note)
+    return notes
+
+
 def fetch_obsidian(cfg, previous):
+    if os.environ.get("GITHUB_ACTIONS") == "true" or os.environ.get("CI") == "true":
+        kept = previous_notes(previous)
+        print(f"[info] Running in CI: no vault here. Keeping {len(kept)} Obsidian note(s) from the last local sync.")
+        return kept, False
     vault = cfg.get("vault_path")
     if not vault:
-        print("[info] No vault_path set (sync_config.local.json or OBSIDIAN_VAULT). Skipping Obsidian.")
-        return [p for p in previous if p.get("sources") == ["Obsidian"]], False
+        kept = previous_notes(previous)
+        print(f"[info] No vault_path set (sync_config.local.json or OBSIDIAN_VAULT). Keeping {len(kept)} note(s) from the last sync.")
+        return kept, False
     vault = Path(vault)
     if not vault.is_dir():
-        print(f"[warn] Vault folder not found. Keeping Obsidian projects from the last sync.")
-        return [p for p in previous if p.get("sources") == ["Obsidian"]], False
+        kept = previous_notes(previous)
+        print(f"[warn] Vault folder not found. Keeping {len(kept)} Obsidian note(s) from the last sync.")
+        return kept, False
 
     notes = []
     for path in vault.rglob("*.md"):
@@ -295,8 +323,8 @@ def merge(github, obsidian):
     by_repo = {p["repo"].lower(): p for p in github}
     merged = list(github)
     for note in obsidian:
-        repo = by_repo.get(note.pop("github", "").lower()) if note.get("github") else None
-        note.pop("github", None)
+        gh = (note.pop("github", None) or "").lower()
+        repo = by_repo.get(gh) if gh else None
         if repo is None:
             # Obsidian-only project: guess a primary language from the stack.
             note["primary_language"] = note["stack"][0] if note["stack"] else None
@@ -312,6 +340,8 @@ def merge(github, obsidian):
         repo["demo_url"] = note["demo_url"] or repo["demo_url"]
         repo["featured"] = repo["featured"] or note["featured"]
         repo["sources"] = ["GitHub", "Obsidian"]
+        # Keep the note's own fields so a run without the vault (CI) can re-apply them.
+        repo["obsidian"] = {k: note[k] for k in OVERLAY_KEYS}
     # Newest first, then featured and note-backed projects float to the top (sort is stable).
     merged.sort(key=lambda p: p.get("updated") or "", reverse=True)
     merged.sort(key=lambda p: (not p["featured"], "Obsidian" not in p["sources"]))
@@ -329,6 +359,10 @@ def main():
     if not projects and previous:
         print("[warn] Nothing synced; leaving the existing data/projects.json untouched.")
         return 1
+
+    if projects == previous:
+        print(f"[done] No changes: data/projects.json already up to date ({len(projects)} projects).")
+        return 0
 
     out = {
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),

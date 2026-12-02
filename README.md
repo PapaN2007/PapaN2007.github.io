@@ -24,17 +24,31 @@ Plain HTML, CSS and JavaScript. No build step, no frameworks, so it runs on GitH
 
 ## 1. Updating the site
 
-Whenever you push a new repo or add or change a portfolio note in Obsidian:
+### Automatic: new GitHub repos
+
+`.github/workflows/sync-portfolio.yml` runs every 6 hours, on every push to `main`, and on demand (**Actions → Sync portfolio → Run workflow**). It:
+1. Runs `sync_data.py` with the built-in `GITHUB_TOKEN`.
+2. Commits `data/projects.json` if any repo was added or updated.
+3. Redeploys GitHub Pages.
+
+So new repos show up on the site within about 6 hours, with nothing for you to do. The Action can't see your Obsidian vault, so it keeps the notes from your last local sync as they are.
+
+Because the bot commits to `main`, run `git pull` before you edit anything locally.
+
+### Manual: Obsidian notes
+
+Whenever you add or change a portfolio note in Obsidian, run this locally (or open Claude Code in this folder and say **"sync obsidian"**):
 
 ```powershell
 cd path\to\portfolio
+git pull
 python sync_data.py
 git add -A
 git commit -m "Sync projects"
 git push
 ```
 
-GitHub Pages redeploys in about a minute.
+The push triggers the workflow, which redeploys the site in about a minute.
 
 To preview locally first (opening `index.html` directly won't load the data):
 

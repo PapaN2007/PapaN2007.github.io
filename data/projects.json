@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:39:51+00:00",
+  "generated_at": "2026-12-02T03:54:23+00:00",
   "github_username": "PapaN2007",
   "github_synced": true,
   "obsidian_synced": true,
@@ -37,7 +37,24 @@
       "created": "2026-11-24T15:50:28Z",
       "updated": "2026-11-24T15:51:09Z",
       "pushed_at": "2026-11-24T15:51:09Z",
-      "featured": false
+      "featured": false,
+      "obsidian": {
+        "title": "Millionaire Quiz Game",
+        "summary": "Team 13 CS 103 hackathon game: a raylib \"Who Wants to Be a Millionaire\" quiz about early cinema tech.",
+        "notes": "A \"Who Wants to Be a Millionaire\" style quiz game built in C++ with raylib 5.5 for a CS 103 hackathon (team of three). Players answer 7 questions about early cinema technology drawn from the *Calculating Empires* diagram, climbing a prize ladder.\n\n- Screen state machine (start screen, gameplay) with mouse-driven answer buttons\n- Shared game logic split into `GameLogic` and `Question` modules, built with CMake\n- Custom word-wrapping so answers fit inside pixel-art button images\n- Instant feedback with an explanation after every answer",
+        "stack": [
+          "C++",
+          "raylib",
+          "CMake"
+        ],
+        "topics": [
+          "cpp",
+          "cs"
+        ],
+        "status": "In Progress",
+        "demo_url": "",
+        "featured": false
+      }
     },
     {
       "id": "gh-code-catcher-main",
@@ -72,7 +89,23 @@
       "created": "2025-12-15T02:53:17Z",
       "updated": "2025-12-15T02:53:35Z",
       "pushed_at": "2025-12-15T02:53:35Z",
-      "featured": false
+      "featured": false,
+      "obsidian": {
+        "title": "Code-Catcher Extension",
+        "summary": "Open-source Chrome extension that captures TOTP and email verification codes; issues #22 and #27.",
+        "notes": "Open-source Chrome extension (React) that finds TOTP and email verification codes, including codes sitting in a Gmail inbox, so you don't have to copy them by hand.\n\n- Worked on an email-code display card (issue #22)\n- Worked on dark mode with a theme context, provider and toggle (issue #27)\n- Debugged an account-deletion callback mismatch between components",
+        "stack": [
+          "React",
+          "JavaScript",
+          "Chrome Extension"
+        ],
+        "topics": [
+          "cs"
+        ],
+        "status": "In Progress",
+        "demo_url": "",
+        "featured": false
+      }
     },
     {
       "id": "gh-hot-or-cold_papandiaye_u5l3",
