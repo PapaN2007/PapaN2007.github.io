@@ -1,0 +1,12 @@
+{
+  "github_username": "PapaN2007",
+  "hide_repos": ["mytestrepo", "Team13Hackathon2"],
+  "skip_empty_repos": true,
+  "skip_forks": false,
+  "active_days": 120,
+  "strip_from_titles": ["PapaNdiaye", "PapaN", "PNdiaye", "Ndiaye"],
+  "repo_overrides": {
+    "BJ": { "title": "Blackjack (BJ)" },
+    "PapaNdiaye.csv": { "title": "CSV Web Page" }
+  }
+}

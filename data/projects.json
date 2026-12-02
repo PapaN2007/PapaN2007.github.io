@@ -1,0 +1,638 @@
+{
+  "generated_at": "2026-12-02T03:35:34+00:00",
+  "github_username": "PapaN2007",
+  "github_synced": true,
+  "obsidian_synced": true,
+  "projects": [
+    {
+      "id": "gh-team13-hackathon2",
+      "title": "Millionaire Quiz Game",
+      "repo": "Team13-Hackathon2",
+      "summary": "Team 13 CS 103 hackathon game: a raylib \"Who Wants to Be a Millionaire\" quiz about early cinema tech.",
+      "notes": "A \"Who Wants to Be a Millionaire\" style quiz game built in C++ with raylib 5.5 for a CS 103 hackathon (team of three). Players answer 7 questions about early cinema technology drawn from the *Calculating Empires* diagram, climbing a prize ladder.\n\n- Screen state machine (start screen, gameplay) with mouse-driven answer buttons\n- Shared game logic split into `GameLogic` and `Question` modules, built with CMake\n- Custom word-wrapping so answers fit inside pixel-art button images\n- Instant feedback with an explanation after every answer",
+      "languages": {
+        "C++": 20170,
+        "CMake": 902
+      },
+      "primary_language": "C++",
+      "stack": [
+        "C++",
+        "CMake",
+        "raylib"
+      ],
+      "topics": [
+        "cpp",
+        "cs"
+      ],
+      "status": "In Progress",
+      "sources": [
+        "GitHub",
+        "Obsidian"
+      ],
+      "repo_url": "https://github.com/PapaN2007/Team13-Hackathon2",
+      "demo_url": "",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "created": "2026-11-24T15:50:28Z",
+      "updated": "2026-11-24T15:51:09Z",
+      "pushed_at": "2026-11-24T15:51:09Z",
+      "featured": false
+    },
+    {
+      "id": "gh-code-catcher-main",
+      "title": "Code-Catcher Extension",
+      "repo": "code-catcher-main",
+      "summary": "Open-source Chrome extension that captures TOTP and email verification codes; issues #22 and #27.",
+      "notes": "Open-source Chrome extension (React) that finds TOTP and email verification codes, including codes sitting in a Gmail inbox, so you don't have to copy them by hand.\n\n- Worked on an email-code display card (issue #22)\n- Worked on dark mode with a theme context, provider and toggle (issue #27)\n- Debugged an account-deletion callback mismatch between components",
+      "languages": {
+        "JavaScript": 50154,
+        "CSS": 1849,
+        "HTML": 298
+      },
+      "primary_language": "JavaScript",
+      "stack": [
+        "Chrome Extension",
+        "JavaScript",
+        "React"
+      ],
+      "topics": [
+        "cs"
+      ],
+      "status": "In Progress",
+      "sources": [
+        "GitHub",
+        "Obsidian"
+      ],
+      "repo_url": "https://github.com/PapaN2007/code-catcher-main",
+      "demo_url": "",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "created": "2025-12-15T02:53:17Z",
+      "updated": "2025-12-15T02:53:35Z",
+      "pushed_at": "2025-12-15T02:53:35Z",
+      "featured": false
+    },
+    {
+      "id": "gh-hot-or-cold_papandiaye_u5l3",
+      "title": "Hot Or Cold U5L3",
+      "repo": "Hot-Or-Cold_PapaNdiaye_U5L3",
+      "summary": "A JavaScript project.",
+      "notes": "",
+      "languages": {
+        "JavaScript": 4773,
+        "CSS": 4768,
+        "HTML": 2438
+      },
+      "primary_language": "JavaScript",
+      "stack": [],
+      "topics": [],
+      "status": "Completed",
+      "sources": [
+        "GitHub"
+      ],
+      "repo_url": "https://github.com/PapaN2007/Hot-Or-Cold_PapaNdiaye_U5L3",
+      "demo_url": "",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "created": "2025-01-10T19:47:24Z",
+      "updated": "2025-01-10T19:47:41Z",
+      "pushed_at": "2025-01-10T19:47:41Z",
+      "featured": false
+    },
+    {
+      "id": "gh-papandiaye.csv",
+      "title": "CSV Web Page",
+      "repo": "PapaNdiaye.csv",
+      "summary": "An HTML project.",
+      "notes": "",
+      "languages": {
+        "HTML": 2621
+      },
+      "primary_language": "HTML",
+      "stack": [],
+      "topics": [],
+      "status": "Completed",
+      "sources": [
+        "GitHub"
+      ],
+      "repo_url": "https://github.com/PapaN2007/PapaNdiaye.csv",
+      "demo_url": "https://papan2007.github.io/PapaNdiaye.csv/",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "created": "2025-01-03T20:02:37Z",
+      "updated": "2025-01-03T20:02:59Z",
+      "pushed_at": "2025-01-03T20:02:59Z",
+      "featured": false
+    },
+    {
+      "id": "gh-socialmedia2",
+      "title": "Social Media 2",
+      "repo": "SocialMedia2",
+      "summary": "A JavaScript project.",
+      "notes": "",
+      "languages": {
+        "JavaScript": 2448,
+        "CSS": 1381,
+        "HTML": 691
+      },
+      "primary_language": "JavaScript",
+      "stack": [],
+      "topics": [],
+      "status": "Completed",
+      "sources": [
+        "GitHub"
+      ],
+      "repo_url": "https://github.com/PapaN2007/SocialMedia2",
+      "demo_url": "",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "created": "2024-12-19T19:59:10Z",
+      "updated": "2024-12-19T20:01:37Z",
+      "pushed_at": "2024-12-19T20:01:37Z",
+      "featured": false
+    },
+    {
+      "id": "gh-advent2024",
+      "title": "Advent 2024",
+      "repo": "Advent2024",
+      "summary": "A Java project.",
+      "notes": "",
+      "languages": {
+        "Java": 37977
+      },
+      "primary_language": "Java",
+      "stack": [],
+      "topics": [],
+      "status": "Completed",
+      "sources": [
+        "GitHub"
+      ],
+      "repo_url": "https://github.com/PapaN2007/Advent2024",
+      "demo_url": "",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "created": "2024-12-02T18:31:01Z",
+      "updated": "2024-12-18T18:47:41Z",
+      "pushed_at": "2024-12-18T18:47:41Z",
+      "featured": false
+    },
+    {
+      "id": "gh-papan_socialmedia",
+      "title": "Social Media",
+      "repo": "PapaN_SocialMedia",
+      "summary": "A JavaScript project.",
+      "notes": "",
+      "languages": {
+        "JavaScript": 2771,
+        "CSS": 1381,
+        "HTML": 691
+      },
+      "primary_language": "JavaScript",
+      "stack": [],
+      "topics": [],
+      "status": "Completed",
+      "sources": [
+        "GitHub"
+      ],
+      "repo_url": "https://github.com/PapaN2007/PapaN_SocialMedia",
+      "demo_url": "https://papan2007.github.io/PapaN_SocialMedia/",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "created": "2024-12-17T19:32:20Z",
+      "updated": "2024-12-17T19:32:37Z",
+      "pushed_at": "2024-12-17T19:32:37Z",
+      "featured": false
+    },
+    {
+      "id": "gh-mobileappdevproject3",
+      "title": "Mobile App Dev Project 3",
+      "repo": "MobileAppDevProject3",
+      "summary": "A Kotlin project.",
+      "notes": "",
+      "languages": {
+        "Kotlin": 1781
+      },
+      "primary_language": "Kotlin",
+      "stack": [],
+      "topics": [],
+      "status": "Completed",
+      "sources": [
+        "GitHub"
+      ],
+      "repo_url": "https://github.com/PapaN2007/MobileAppDevProject3",
+      "demo_url": "",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "created": "2024-12-05T13:27:41Z",
+      "updated": "2024-12-05T13:27:55Z",
+      "pushed_at": "2024-12-05T13:27:55Z",
+      "featured": false
+    },
+    {
+      "id": "gh-papanblackjack",
+      "title": "Black Jack",
+      "repo": "PapaNBlackJack",
+      "summary": "A JavaScript project.",
+      "notes": "",
+      "languages": {
+        "JavaScript": 1372,
+        "HTML": 543,
+        "CSS": 517
+      },
+      "primary_language": "JavaScript",
+      "stack": [],
+      "topics": [],
+      "status": "Completed",
+      "sources": [
+        "GitHub"
+      ],
+      "repo_url": "https://github.com/PapaN2007/PapaNBlackJack",
+      "demo_url": "https://papan2007.github.io/PapaNBlackJack/",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "created": "2024-10-22T18:26:58Z",
+      "updated": "2024-10-22T18:28:46Z",
+      "pushed_at": "2024-10-22T18:28:46Z",
+      "featured": false
+    },
+    {
+      "id": "gh-papancounter",
+      "title": "Counter",
+      "repo": "PapaNCounter",
+      "summary": "A CSS project.",
+      "notes": "",
+      "languages": {
+        "CSS": 1133,
+        "JavaScript": 585,
+        "HTML": 554
+      },
+      "primary_language": "CSS",
+      "stack": [],
+      "topics": [],
+      "status": "Completed",
+      "sources": [
+        "GitHub"
+      ],
+      "repo_url": "https://github.com/PapaN2007/PapaNCounter",
+      "demo_url": "https://papan2007.github.io/PapaNCounter/",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "created": "2024-10-18T18:32:53Z",
+      "updated": "2024-10-18T18:37:41Z",
+      "pushed_at": "2024-10-18T18:37:41Z",
+      "featured": false
+    },
+    {
+      "id": "gh-papancounterapp",
+      "title": "Counter App",
+      "repo": "PapaNCounterApp",
+      "summary": "A CSS project.",
+      "notes": "",
+      "languages": {
+        "CSS": 1027,
+        "JavaScript": 585,
+        "HTML": 553
+      },
+      "primary_language": "CSS",
+      "stack": [],
+      "topics": [],
+      "status": "Completed",
+      "sources": [
+        "GitHub"
+      ],
+      "repo_url": "https://github.com/PapaN2007/PapaNCounterApp",
+      "demo_url": "https://papan2007.github.io/PapaNCounterApp/",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "created": "2024-10-17T19:06:37Z",
+      "updated": "2024-10-18T18:31:16Z",
+      "pushed_at": "2024-10-18T18:31:16Z",
+      "featured": false
+    },
+    {
+      "id": "gh-wordchecker",
+      "title": "Word Checker",
+      "repo": "WordChecker",
+      "summary": "A Java project.",
+      "notes": "",
+      "languages": {
+        "Java": 108
+      },
+      "primary_language": "Java",
+      "stack": [],
+      "topics": [],
+      "status": "Completed",
+      "sources": [
+        "GitHub"
+      ],
+      "repo_url": "https://github.com/PapaN2007/WordChecker",
+      "demo_url": "https://papan2007.github.io/WordChecker/",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "created": "2024-10-09T15:19:49Z",
+      "updated": "2024-10-09T15:20:39Z",
+      "pushed_at": "2024-10-09T15:20:39Z",
+      "featured": false
+    },
+    {
+      "id": "gh-bj",
+      "title": "Blackjack (BJ)",
+      "repo": "BJ",
+      "summary": "A JavaScript project.",
+      "notes": "",
+      "languages": {
+        "JavaScript": 586,
+        "HTML": 371,
+        "CSS": 62
+      },
+      "primary_language": "JavaScript",
+      "stack": [],
+      "topics": [],
+      "status": "Completed",
+      "sources": [
+        "GitHub"
+      ],
+      "repo_url": "https://github.com/PapaN2007/BJ",
+      "demo_url": "",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "created": "2024-09-20T18:29:50Z",
+      "updated": "2024-09-20T18:41:47Z",
+      "pushed_at": "2024-09-20T18:41:47Z",
+      "featured": false
+    },
+    {
+      "id": "gh-ndiayefinalproject",
+      "title": "Final Project",
+      "repo": "NdiayeFinalProject",
+      "summary": "A Java project.",
+      "notes": "",
+      "languages": {
+        "Java": 53061
+      },
+      "primary_language": "Java",
+      "stack": [],
+      "topics": [],
+      "status": "Completed",
+      "sources": [
+        "GitHub"
+      ],
+      "repo_url": "https://github.com/PapaN2007/NdiayeFinalProject",
+      "demo_url": "",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "created": "2024-05-17T12:40:20Z",
+      "updated": "2024-06-07T13:05:10Z",
+      "pushed_at": "2024-06-07T13:05:10Z",
+      "featured": false
+    },
+    {
+      "id": "gh-ndiayeu6-7project",
+      "title": "U6 7 Project",
+      "repo": "NdiayeU6-7Project",
+      "summary": "A Java project.",
+      "notes": "",
+      "languages": {
+        "Java": 14695
+      },
+      "primary_language": "Java",
+      "stack": [],
+      "topics": [],
+      "status": "Completed",
+      "sources": [
+        "GitHub"
+      ],
+      "repo_url": "https://github.com/PapaN2007/NdiayeU6-7Project",
+      "demo_url": "",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "created": "2024-03-12T12:35:42Z",
+      "updated": "2024-04-07T19:19:32Z",
+      "pushed_at": "2024-04-07T19:19:32Z",
+      "featured": false
+    },
+    {
+      "id": "gh-ndiayeprojectbank",
+      "title": "Project Bank",
+      "repo": "NdiayeProjectBank",
+      "summary": "A Java project.",
+      "notes": "",
+      "languages": {
+        "Java": 16116
+      },
+      "primary_language": "Java",
+      "stack": [],
+      "topics": [],
+      "status": "Completed",
+      "sources": [
+        "GitHub"
+      ],
+      "repo_url": "https://github.com/PapaN2007/NdiayeProjectBank",
+      "demo_url": "",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "created": "2024-01-05T13:40:23Z",
+      "updated": "2024-01-18T21:19:24Z",
+      "pushed_at": "2024-01-18T21:19:24Z",
+      "featured": false
+    },
+    {
+      "id": "gh-treasurehunters",
+      "title": "Treasure Hunters",
+      "repo": "TreasureHunters",
+      "summary": "A Java project.",
+      "notes": "",
+      "languages": {
+        "Java": 34021
+      },
+      "primary_language": "Java",
+      "stack": [],
+      "topics": [],
+      "status": "Completed",
+      "sources": [
+        "GitHub"
+      ],
+      "repo_url": "https://github.com/PapaN2007/TreasureHunters",
+      "demo_url": "",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "created": "2023-12-18T13:25:43Z",
+      "updated": "2023-12-22T13:43:49Z",
+      "pushed_at": "2023-12-22T13:43:49Z",
+      "featured": false
+    },
+    {
+      "id": "gh-ndiayeproject",
+      "title": "Project",
+      "repo": "NdiayeProject",
+      "summary": "A Java project.",
+      "notes": "",
+      "languages": {
+        "Java": 4671
+      },
+      "primary_language": "Java",
+      "stack": [],
+      "topics": [],
+      "status": "Completed",
+      "sources": [
+        "GitHub"
+      ],
+      "repo_url": "https://github.com/PapaN2007/NdiayeProject",
+      "demo_url": "",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "created": "2023-11-17T13:26:58Z",
+      "updated": "2023-11-28T14:00:49Z",
+      "pushed_at": "2023-11-28T14:00:49Z",
+      "featured": false
+    },
+    {
+      "id": "gh-mathgame",
+      "title": "Math Game",
+      "repo": "MathGame",
+      "summary": "A Java project.",
+      "notes": "",
+      "languages": {
+        "Java": 8522
+      },
+      "primary_language": "Java",
+      "stack": [],
+      "topics": [],
+      "status": "Completed",
+      "sources": [
+        "GitHub"
+      ],
+      "repo_url": "https://github.com/PapaN2007/MathGame",
+      "demo_url": "",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "created": "2023-10-25T13:12:57Z",
+      "updated": "2023-10-25T13:14:06Z",
+      "pushed_at": "2023-10-25T13:14:06Z",
+      "featured": false
+    },
+    {
+      "id": "gh-papandiayeu2project",
+      "title": "U2 Project",
+      "repo": "PapaNdiayeU2Project",
+      "summary": "A Java project.",
+      "notes": "",
+      "languages": {
+        "Java": 6940
+      },
+      "primary_language": "Java",
+      "stack": [],
+      "topics": [],
+      "status": "Completed",
+      "sources": [
+        "GitHub"
+      ],
+      "repo_url": "https://github.com/PapaN2007/PapaNdiayeU2Project",
+      "demo_url": "",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "created": "2023-10-23T13:20:44Z",
+      "updated": "2023-10-23T13:20:50Z",
+      "pushed_at": "2023-10-23T13:20:50Z",
+      "featured": false
+    },
+    {
+      "id": "gh-pndiayetipcalculator",
+      "title": "Tip Calculator",
+      "repo": "PNdiayeTipCalculator",
+      "summary": "A Java project.",
+      "notes": "",
+      "languages": {
+        "Java": 2973
+      },
+      "primary_language": "Java",
+      "stack": [],
+      "topics": [],
+      "status": "Completed",
+      "sources": [
+        "GitHub"
+      ],
+      "repo_url": "https://github.com/PapaN2007/PNdiayeTipCalculator",
+      "demo_url": "",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "created": "2023-10-01T15:28:38Z",
+      "updated": "2023-10-01T15:28:41Z",
+      "pushed_at": "2023-10-01T15:28:41Z",
+      "featured": false
+    },
+    {
+      "id": "gh-ndiayeu2l1",
+      "title": "U2L1",
+      "repo": "NDiayeU2L1",
+      "summary": "A Java project.",
+      "notes": "",
+      "languages": {
+        "Java": 3594
+      },
+      "primary_language": "Java",
+      "stack": [],
+      "topics": [],
+      "status": "Completed",
+      "sources": [
+        "GitHub"
+      ],
+      "repo_url": "https://github.com/PapaN2007/NDiayeU2L1",
+      "demo_url": "",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "created": "2023-09-22T13:14:07Z",
+      "updated": "2023-09-22T13:14:13Z",
+      "pushed_at": "2023-09-22T13:14:13Z",
+      "featured": false
+    },
+    {
+      "id": "gh-ndiayetipcalculator",
+      "title": "Tip Calculator",
+      "repo": "NdiayeTipCalculator",
+      "summary": "A Java project.",
+      "notes": "",
+      "languages": {
+        "Java": 2540
+      },
+      "primary_language": "Java",
+      "stack": [],
+      "topics": [],
+      "status": "Completed",
+      "sources": [
+        "GitHub"
+      ],
+      "repo_url": "https://github.com/PapaN2007/NdiayeTipCalculator",
+      "demo_url": "",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "created": "2023-09-21T13:08:57Z",
+      "updated": "2023-09-21T13:23:47Z",
+      "pushed_at": "2023-09-21T13:23:47Z",
+      "featured": false
+    }
+  ]
+}

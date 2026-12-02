@@ -1,0 +1,26 @@
+# Private: your local vault path. Never push this.
+sync_config.local.json
+.env
+*.local.json
+!sync_config.local.example.json
+
+# Obsidian / vault files, in case any get copied here by accident
+.obsidian/
+*.canvas
+vault/
+
+# Temp & build files
+data/*.tmp
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor / OS clutter
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

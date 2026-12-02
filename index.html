@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Papa Ndiaye | Portfolio</title>
+  <meta name="description" content="Papa Ndiaye: Computer Engineering & Software Development. Projects, skills and activity, synced from GitHub and Obsidian." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="nebula" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="logo" href="#top" aria-label="Home"><span>PN</span></a>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <p class="eyebrow" id="school"></p>
+      <h1 id="name">Papa Ndiaye</h1>
+      <p class="role" id="role"></p>
+      <p class="bio" id="bio"></p>
+      <div class="links" id="links"></div>
+      <div class="stats" id="hero-stats"></div>
+    </section>
+
+    <!-- Project tracker -->
+    <section id="projects" class="section">
+      <div class="section-head">
+        <h2>Project Tracker</h2>
+        <p class="muted" id="sync-info"></p>
+      </div>
+
+      <div class="filters" role="search">
+        <label class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="search" type="search" placeholder="Search projects, languages, notes..." autocomplete="off" />
+        </label>
+        <select id="filter-language" aria-label="Filter by language"><option value="">All languages</option></select>
+        <select id="filter-status" aria-label="Filter by status">
+          <option value="">All statuses</option>
+          <option>In Progress</option>
+          <option>Completed</option>
+          <option>Archived</option>
+        </select>
+        <div class="segmented" id="filter-source" role="group" aria-label="Filter by source">
+          <button type="button" data-source="" class="active">All</button>
+          <button type="button" data-source="GitHub">GitHub</button>
+          <button type="button" data-source="Obsidian">Obsidian</button>
+        </div>
+      </div>
+
+      <p class="result-count muted" id="result-count" aria-live="polite"></p>
+      <div class="grid" id="project-grid"></div>
+      <p class="empty" id="empty" hidden>No projects match those filters.</p>
+    </section>
+
+    <!-- Skills & activity -->
+    <section id="skills" class="section">
+      <div class="section-head">
+        <h2>Skills &amp; Activity</h2>
+        <p class="muted">Calculated from the code in every synced repo.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="panel">
+          <h3>Top languages <span class="muted small">share of code</span></h3>
+          <div id="lang-chart" class="hbars"></div>
+        </article>
+        <article class="panel">
+          <h3>Project status</h3>
+          <div id="status-tiles" class="tiles"></div>
+          <h3 class="mt">Frameworks &amp; tools</h3>
+          <div id="stack-chips" class="chips"></div>
+        </article>
+        <article class="panel wide">
+          <h3>Activity <span class="muted small">projects by year last updated</span></h3>
+          <div id="year-chart" class="vbars"></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2>Let's build something</h2>
+      <p class="muted">Open to internships, research and collaboration.</p>
+      <div class="links" id="contact-links"></div>
+    </section>
+  </main>
+
+  <footer class="footer muted">
+    <span>&copy; <span id="year"></span> Papa Ndiaye</span>
+    <span>Data synced from GitHub &amp; Obsidian</span>
+  </footer>
+
+  <!-- Project modal -->
+  <dialog id="modal" aria-labelledby="modal-title">
+    <button class="modal-close" id="modal-close" aria-label="Close">&times;</button>
+    <div id="modal-body"></div>
+  </dialog>
+
+  <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
