@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:10:45+00:00",
+  "generated_at": "2026-12-11T17:10:41+00:00",
   "github_username": "PapaN2007",
   "github_synced": true,
   "obsidian_synced": true,
@@ -114,7 +114,8 @@
       "summary": "A C++ project.",
       "notes": "",
       "languages": {
-        "C++": 105
+        "C++": 5213,
+        "C": 1749
       },
       "primary_language": "C++",
       "stack": [],
@@ -129,8 +130,8 @@
       "forks": 0,
       "fork": false,
       "created": "2026-12-09T16:01:50Z",
-      "updated": "2026-12-11T16:04:22Z",
-      "pushed_at": "2026-12-11T16:04:22Z",
+      "updated": "2026-12-11T16:57:25Z",
+      "pushed_at": "2026-12-11T16:57:25Z",
       "featured": false
     },
     {
